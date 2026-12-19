@@ -1,6 +1,6 @@
 # Shan's Problem 8.3 for r = 8: 9τ ≤ n + m for linear intersecting 8-uniform hypergraphs
 
-Lean 4 proof by Matthew Fong (Tonbridge School, Tonbridge, UK), December 2026.
+Note: [PDF](paper/Fong-Shan-8.3-r8.pdf). Lean 4 proof by Matthew Fong (Tonbridge School, Tonbridge, UK), December 2026.
 
 **Source.** E. Shan, arXiv:2612.20621, Problem 8.3.
 
