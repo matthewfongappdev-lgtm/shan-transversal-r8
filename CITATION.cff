@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite them as below."
+title: "Shan's Problem 8.3 for r = 8: 9τ ≤ n + m for linear intersecting 8-uniform hypergraphs"
+authors:
+  - family-names: Fong
+    given-names: Matthew
+    affiliation: "Tonbridge School, Tonbridge, UK"
+date-released: 2026-12-19
+version: "1.0.0"
+license: MIT
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
